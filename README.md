@@ -14,6 +14,8 @@ First-release learning implementation, with explicit scope below. This is one in
 - Tempo range 40–240 BPM and looping playback snapshots.
 - MIDI file export with tempo and paired note-on/off events.
 - Properties-based pattern save/open and clear controls.
+- Straight rock and Half-time starter grooves that can be edited in the same grid.
+- A separate column gives each drum name room beside the numbered steps.
 
 ## Requirements
 
@@ -32,7 +34,7 @@ Commands run from the repository root. Lines marked for a particular operating s
 
 ## Example workflow
 
-Place kick steps at 1 and 9, snare at 5 and 13, and closed hats on odd steps. Play the loop, stop, change tempo, and restart. Save/open the editable pattern and export MIDI to inspect in a DAW.
+Choose **Straight rock** and select **Load groove**. The pattern places kick steps at 1 and 9, snare at 5 and 13, and closed hats on odd steps. Edit any step, then type a tempo and play or export. Play, save, and export validate the edited tempo directly.
 
 ## Architecture, configuration, and data
 
